@@ -8,6 +8,7 @@ cannot possibly sleep yet.
 import os
 from pathlib import Path
 
+# 111 characters, inside the 120-character gate.
 LINE = (
     "No bed yet, Mama \u2014 Mr. Pickles is still awake, and he only "
     "sleeps after the dragon story, the short one, twice."
